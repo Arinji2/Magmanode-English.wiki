@@ -1,4 +1,4 @@
-# Java Versions are crucial for running Minecraft. This is why you get errors saying you have the incorrect Java Version for the Minecraft Version whilst starting. Please note the following.
+![](https://ibb.co/wKcXz6h)# Java Versions are crucial for running Minecraft. This is why you get errors saying you have the incorrect Java Version for the Minecraft Version whilst starting. Please note the following.
 
 Minecraft Version                     Java Version
 1.8.8                                 Java 8
