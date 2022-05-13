@@ -20,4 +20,4 @@ Now that the details are all clear, the tutorial part begins from below:
 7. Choose the correct Java Version based on the table in the top of this wiki.
 8. And finally click Select.
 
-                                                  Congratulations you are done, Enjoy your server. 
+                                           Congratulations you are done, Enjoy your server. 
