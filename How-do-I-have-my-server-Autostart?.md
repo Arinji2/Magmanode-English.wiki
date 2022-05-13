@@ -10,4 +10,5 @@ Now that the details are all clear, the tutorial part begins from below:
 8. Make sure the popup values are equal to this, if not please change them by clicking on the text ![Schedules](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Schedules3.png
 )
 9. Finally click on Create Task.
+
                                            Congratulations you are done, Enjoy your server. 
