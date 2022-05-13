@@ -9,7 +9,8 @@ Now that the details are all clear, the tutorial part begins from below:
    button.
 5. And finally, you can load this world in by setting the level-name in the server.properties file to the folder name.
                                    
-                                                  ## Alternative Method( For more than 1 world)
+                                           Alternative Method( For more than 1 World File)
+
 6. If you are using a multiverse plugin, do not change the server.properties folder. Directly load it through the commands from the plugin.
 
-                                                       Congratulations you are done, Enjoy your server. 
+                                           Congratulations you are done, Enjoy your server. 
