@@ -11,3 +11,5 @@ Minecraft Version                     Java Version
 
 Now that the details are all clear, the tutorial part begins from below:
 1. Go to [Magmanode](https://www.magmanode.com/services)
+2. Click Modify
+3. Click on https://ibb.co/wKcXz6h
