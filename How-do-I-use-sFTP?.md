@@ -3,8 +3,7 @@
 Now that the details are all clear, the tutorial part begins from below:
 1. Download Filezilla from [Filezilla](https://filezilla-project.org/download.php?type=client)
 2. Run the setup, and make sure the software downloads successfully.
-3. Next open Filezilla and the Settings Page in the the [Magmanode Panel] 
-   (https://backend.magmanode.com) ![Settings](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Settings.png)
+3. Next open Filezilla and the Settings Page in the the [Magmanode Panel](https://backend.magmanode.com) ![Settings](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Settings.png)
 
 https://ibb.co/kXSV0bB
 
