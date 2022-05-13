@@ -1,4 +1,4 @@
-![](https://ibb.co/wKcXz6h)# Java Versions are crucial for running Minecraft. This is why you get errors saying you have the incorrect Java Version for the Minecraft Version whilst starting. Please note the following.
+# Java Versions are crucial for running Minecraft. This is why you get errors saying you have the incorrect Java Version for the Minecraft Version whilst starting. Please note the following.
 
 Minecraft Version                     Java Version
 1.8.8                                 Java 8
@@ -12,4 +12,4 @@ Minecraft Version                     Java Version
 Now that the details are all clear, the tutorial part begins from below:
 1. Go to [Magmanode](https://www.magmanode.com/services)
 2. Click Modify
-3. Click on ![Others](https://ibb.co/wKcXz6h)
+3. Click on ![Others](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Others.png)
