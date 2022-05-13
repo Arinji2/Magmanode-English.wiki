@@ -3,7 +3,7 @@
 Now that the details are all clear, the tutorial part begins from below:
 1. Firstly download the world zip file
 2. Upload this zip file to your server by dragging the .zip folder! If you world is over 100mb, it is recommended to use sFTP to properly upload files with 
-   no issues. (If you do not know how sFTP works, try this [SFTP]())
+   no issues. (If you do not know how sFTP works, try this [SFTP](https://github.com/Arinji2/Magmanode/wiki/How-do-I-use-sFTP%3F))
 3. Upload it in the directory /home/container, where your home directory usually is.
 4. Extract the folder to the same directory by simply left clicking the 3 dots beside the newly added file and clicking on the unarchiving 
    button.
