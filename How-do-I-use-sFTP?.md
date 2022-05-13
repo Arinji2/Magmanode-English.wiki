@@ -4,19 +4,12 @@ Now that the details are all clear, the tutorial part begins from below:
 1. Download Filezilla from [Filezilla](https://filezilla-project.org/download.php?type=client)
 2. Run the setup, and make sure the software downloads successfully.
 3. Next open Filezilla and the Settings Page in the the [Magmanode Panel](https://backend.magmanode.com) ![Settings](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Settings.png)
+4. And fill in the details on FileZilla via the data given below:
+- Host: Put in the Server Address 
+![Address](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Address.png)
+- Username: Put in the Username
+![Username](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Username.png)
+- Password: Put in the password you use to login
+- Port: Leave this empty
 
-https://ibb.co/kXSV0bB
-
-
-For
-Host: Put in the Server Address
-
-https://ibb.co/mNg9f0B
-
-Username: Put in the Username (Yours will be different from the one in the faq)
-
-
-https://ibb.co/2Wbd2ZG
-
-
-Password: Put the password you use to login to the panel 
+                                           Congratulations you are done, Enjoy your server. 
