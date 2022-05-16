@@ -2,11 +2,11 @@
 
 Now that the details are all clear, the tutorial part begins from below:
 1. Go to [Magmanode](https://backend.magmanode.com)
-3. Click on the Schedules tab ![schedules](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Schedules.png)
-4. Click create schedule
-5. Make sure the popup values are equal to this, if not please change them ![Schedules](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Schedules1.png)
-6. Click on the newly created schedule, make sure you are in this menu. ![Schedules](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Schedules2.png)
-7. Click on new task.
+2. Click on the Schedules tab ![schedules](https://github.com/Arinji2/Magmanode-English/blob/main/Wiki%20Pics/Schedules.png)
+3. Click create schedule
+4. Make sure the popup values are equal to this, if not please change them ![Schedules](https://github.com/Arinji2/Magmanode-English/blob/main/Wiki%20Pics/Schedules1.png)
+5. Click on the newly created schedule, make sure you are in this menu. ![Schedules](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Schedules2.png)
+6. Click on new task.
 8. Make sure the popup values are equal to this, if not please change them by clicking on the text ![Schedules](https://github.com/Arinji2/Magmanode/blob/main/Wiki%20Pics/Schedules3.png
 )
 9. Finally click on Create Task.
